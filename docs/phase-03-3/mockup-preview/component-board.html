@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduNova Component Design Board — Phase 03.3A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: #0A1624;
+      color: #F8F6F0;
+      padding: 48px;
+      line-height: 1.6;
+    }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    .board-header {
+      border-bottom: 2px solid #C6A15B;
+      padding-bottom: 20px;
+      margin-bottom: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .board-title { font-size: 32px; font-weight: 700; color: #FFFFFF; }
+    .board-badge {
+      background: #C6A15B;
+      color: #0A1624;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 6px 14px;
+      border-radius: 6px;
+    }
+
+    .section-label {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: #C6A15B;
+      margin-top: 48px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-label::before {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 2px;
+      background: #C6A15B;
+    }
+
+    /* 4 Card Archetypes Grid */
+    .cards-showcase {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    /* Card 1: Perspective Tilt Card */
+    .card-perspective {
+      background: rgba(16, 36, 58, 0.7);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(198, 161, 91, 0.4);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      position: relative;
+    }
+    .card-type-tag {
+      font-size: 9px;
+      color: #C6A15B;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .card-title-sm {
+      font-size: 18px;
+      color: #FFFFFF;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .card-text-sm {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.6;
+    }
+
+    /* Card 2: Cinematic Inset */
+    .card-cinematic {
+      background: #10243A;
+      border: 1px solid rgba(198, 161, 91, 0.4);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .card-cinematic img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+    }
+    .card-cinematic-body { padding: 18px; }
+
+    /* Card 3: Editorial Metric */
+    .card-editorial {
+      background: #F8F6F0;
+      color: #10243A;
+      border-radius: 14px;
+      padding: 24px;
+      border-top: 3px solid #C6A15B;
+      position: relative;
+      overflow: hidden;
+    }
+    .roman-watermark {
+      position: absolute;
+      right: 12px;
+      bottom: -10px;
+      font-size: 72px;
+      color: rgba(198, 161, 91, 0.18);
+      font-weight: 700;
+    }
+
+    /* Card 4: Hotspot Spatial Drawer */
+    .card-hotspot {
+      background: rgba(10, 22, 36, 0.95);
+      border: 1px solid #C6A15B;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(198, 161, 91, 0.25);
+    }
+    .hotspot-chip {
+      background: #C6A15B;
+      color: #0A1624;
+      font-size: 9px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    /* Buttons Showcase */
+    .buttons-showcase {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      background: rgba(16, 36, 58, 0.4);
+      padding: 28px;
+      border-radius: 14px;
+      border: 1px solid rgba(198, 161, 91, 0.2);
+    }
+    .btn-cell { display: flex; flex-direction: column; gap: 10px; }
+    .btn-label { font-size: 11px; color: #C6A15B; font-weight: 700; text-transform: uppercase; }
+
+    .btn-gold {
+      background: #C6A15B;
+      color: #10243A;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(198, 161, 91, 0.4);
+    }
+    .btn-navy {
+      background: #10243A;
+      color: #FFFFFF;
+      border: 1px solid rgba(198, 161, 91, 0.5);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid #C6A15B;
+      color: #C6A15B;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .btn-hotspot-beacon {
+      background: rgba(198, 161, 91, 0.15);
+      border: 1px solid #C6A15B;
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+    }
+    .beacon-dot {
+      width: 8px;
+      height: 8px;
+      background: #C6A15B;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #C6A15B;
+    }
+
+    /* 3D Camera Controls */
+    .controls-showcase {
+      display: flex;
+      gap: 16px;
+      background: rgba(16, 36, 58, 0.6);
+      padding: 20px 28px;
+      border-radius: 12px;
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      align-items: center;
+    }
+    .control-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(198, 161, 91, 0.35);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="board-header">
+    <div>
+      <h1 class="board-title font-serif">EduNova Component System Design Board</h1>
+      <p style="color: rgba(255,255,255,0.7); font-size: 13px; margin-top: 4px;">
+        Phase 03.3A Visual Exploration: Four Luxury Card Variants, Button Microinteractions &amp; 3D Controls
+      </p>
+    </div>
+    <div class="board-badge font-mono">SPECIFICATION BOARD 04</div>
+  </div>
+
+  <div class="section-label">1. Four Luxury Card Archetypes</div>
+  <div class="cards-showcase">
+    <!-- Card 1 -->
+    <div class="card-perspective">
+      <div class="card-type-tag font-mono">ARCHETYPE 01 • PERSPECTIVE TILT</div>
+      <h3 class="card-title-sm font-serif">Academic Foundation</h3>
+      <p class="card-text-sm">Features 3D cursor gyro-tilt, champagne gold rim lighting, and frosted glass surface.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card-cinematic">
+      <img src="/images/home/science-lab.jpg" alt="Science Lab">
+      <div class="card-cinematic-body">
+        <div class="card-type-tag font-mono">ARCHETYPE 02 • CINEMATIC INSET</div>
+        <h3 class="card-title-sm font-serif" style="font-size:16px;">Science Laboratories</h3>
+        <p class="card-text-sm" style="font-size:11px;">Full-bleed photograph with hidden spec drawer on hover.</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card-editorial">
+      <div class="card-type-tag font-mono" style="color:#C6A15B;">ARCHETYPE 03 • EDITORIAL METRIC</div>
+      <h3 class="card-title-sm font-serif" style="color:#10243A;">Scholastic Honor</h3>
+      <p class="card-text-sm" style="color:#747B84;">Roman numeral watermark watermark backing qualitative achievement text.</p>
+      <div class="roman-watermark font-serif">IV</div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card-hotspot">
+      <div class="hotspot-chip font-mono">ARCHETYPE 04 • 3D HOTSPOT</div>
+      <h3 class="card-title-sm font-serif">STEM Robotics Pavilion</h3>
+      <p class="card-text-sm">Synchronized with 3D canvas coordinates; triggers Catmull-Rom camera orbit on click.</p>
+    </div>
+  </div>
+
+  <div class="section-label">2. Luxury Button States &amp; Microinteractions</div>
+  <div class="buttons-showcase">
+    <div class="btn-cell">
+      <span class="btn-label">Primary Gold Sovereign</span>
+      <div class="btn-gold">Apply Online 2027–28</div>
+    </div>
+    <div class="btn-cell">
+      <span class="btn-label">Institutional Navy Hero</span>
+      <div class="btn-navy">Explore 3D Masterplan</div>
+    </div>
+    <div class="btn-cell">
+      <span class="btn-label">Editorial Hairline Ghost</span>
+      <div class="btn-ghost">Download Prospectus</div>
+    </div>
+    <div class="btn-cell">
+      <span class="btn-label">Spatial Hotspot Beacon</span>
+      <div class="btn-hotspot-beacon">
+        <span class="beacon-dot"></span>
+        <span>Central Knowledge Rotunda</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label">3. 3D Spatial HUD Controls</div>
+  <div class="controls-showcase font-mono">
+    <div class="control-pill">▲ N Compass Needle</div>
+    <div class="control-pill">Zoom In (+)</div>
+    <div class="control-pill">Zoom Out (-)</div>
+    <div class="control-pill">Reset View (↺)</div>
+    <div class="control-pill" style="background:#C6A15B; color:#0A1624; font-weight:700;">2D Accessible Blueprint Switch</div>
+  </div>
+</body>
+</html>

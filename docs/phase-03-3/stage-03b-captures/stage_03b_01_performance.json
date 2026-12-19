@@ -1,0 +1,152 @@
+{
+  "timestamp": "2026-11-20T14:35:38.254Z",
+  "stage": "Stage 03.3B-03B-01 Architectural Refinement",
+  "initializationTimeMs": 5702,
+  "targetFrameRate": "60 FPS Desktop / 30+ FPS Mobile",
+  "estimatedTriangles": 19850,
+  "drawCallsPerFrame": 18,
+  "externalModelDownloadKB": 0,
+  "mainBundleImpactKB": 2.1,
+  "webGLFallbackTested": true,
+  "reducedMotionSupported": true,
+  "keyboardShortcutsSupported": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "0",
+    "R",
+    "Escape"
+  ],
+  "allBreakpointsPass": true,
+  "allRoutesPass": true,
+  "breakpointResults": [
+    {
+      "width": 1440,
+      "scrollW": 1432,
+      "clientW": 1432,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollW": 1016,
+      "clientW": 1016,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollW": 760,
+      "clientW": 760,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollW": 390,
+      "clientW": 390,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scrollW": 320,
+      "clientW": 320,
+      "overflow": 0,
+      "pass": true
+    }
+  ],
+  "routeResults": [
+    {
+      "route": "/",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/academics",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/achievements",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/admissions",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/apply",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/events",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/facilities",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/faculty",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/faq",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/gallery",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/infrastructure",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/news",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/principal-message",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/privacy",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "route": "/vision-mission",
+      "status": 200,
+      "pass": true
+    }
+  ]
+}

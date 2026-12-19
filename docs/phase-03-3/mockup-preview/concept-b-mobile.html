@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduNova Concept B Mobile — Immersive Future Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: #0A1624;
+      color: #F8F6F0;
+      width: 390px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    .mob-nav-pill {
+      margin: 12px 16px;
+      background: rgba(16, 36, 58, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(198, 161, 91, 0.4);
+      border-radius: 9999px;
+      padding: 10px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-title { font-size: 16px; font-weight: 700; color: #FFFFFF; }
+    .brand-sub { font-size: 8px; color: #C6A15B; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; }
+
+    .mob-hero-3d {
+      padding: 24px 16px;
+      background: radial-gradient(circle at top right, #193B5A 0%, #10243A 60%, #0A1624 100%);
+    }
+    .telemetry-chip {
+      font-size: 9px;
+      color: #C6A15B;
+      background: rgba(198, 161, 91, 0.12);
+      padding: 4px 10px;
+      border-radius: 9999px;
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .pulse-dot { width: 5px; height: 5px; background: #C6A15B; border-radius: 50%; box-shadow: 0 0 6px #C6A15B; }
+    .mob-h1 { font-size: 34px; line-height: 1.12; font-weight: 700; color: #FFFFFF; margin-bottom: 12px; }
+    .mob-h1 span { color: #C6A15B; }
+
+    /* Mobile 3D Spatial Canvas Box */
+    .mob-spatial-box {
+      background: rgba(16, 36, 58, 0.6);
+      border: 1px solid rgba(198, 161, 91, 0.35);
+      border-radius: 14px;
+      height: 280px;
+      position: relative;
+      overflow: hidden;
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mob-spatial-svg { width: 85%; height: 85%; filter: drop-shadow(0 0 16px rgba(198, 161, 91, 0.3)); }
+    .mob-hud-bottom {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      right: 10px;
+      background: rgba(10, 22, 36, 0.9);
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      border-radius: 8px;
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+    }
+
+    .mob-card-3d {
+      margin: 16px;
+      background: rgba(16, 36, 58, 0.6);
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      border-radius: 12px;
+      padding: 20px;
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body>
+  <div class="mob-nav-pill">
+    <div>
+      <div class="brand-title font-serif">EduNova</div>
+      <div class="brand-sub">Spatial Mobile Masterplan</div>
+    </div>
+    <div style="font-size:10px; color:#C6A15B; font-weight:700; border:1px solid #C6A15B; padding:4px 10px; border-radius:9999px;">
+      3D Active
+    </div>
+  </div>
+
+  <section class="mob-hero-3d">
+    <div class="telemetry-chip font-mono">
+      <span class="pulse-dot"></span>
+      <span>MOBILE 3D DIGITAL TWIN • 30 FPS</span>
+    </div>
+    <h1 class="mob-h1 font-serif">
+      The Spatial <span>Campus</span>.
+    </h1>
+    <p style="font-size:12px; color:rgba(255,255,255,0.75); line-height:1.5;">
+      Touch and drag to rotate EduNova's 18-acre architectural masterplan. Tap glowing beacons to inspect learning hubs.
+    </p>
+
+    <!-- Mobile 3D Canvas Box -->
+    <div class="mob-spatial-box">
+      <svg class="mob-spatial-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 150 L200 60 L360 150 L200 240 Z" stroke="#193B5A" stroke-width="2" fill="rgba(16, 36, 58, 0.4)"/>
+        <path d="M170 140 L170 100 Q200 80 230 100 L230 140 Z" fill="rgba(198, 161, 91, 0.25)" stroke="#C6A15B" stroke-width="1.5"/>
+        <ellipse cx="200" cy="100" rx="26" ry="10" fill="rgba(198, 161, 91, 0.4)" stroke="#C6A15B" stroke-width="1.5"/>
+        <circle cx="200" cy="98" r="6" fill="#C6A15B"/>
+        <circle cx="120" cy="160" r="6" fill="#C6A15B"/>
+        <circle cx="280" cy="160" r="6" fill="#C6A15B"/>
+      </svg>
+      <div class="mob-hud-bottom font-mono">
+        <span style="color:#C6A15B;">TOUCH TO ORBIT</span>
+        <button style="background:#C6A15B; color:#0A1624; border:none; font-size:9px; font-weight:800; padding:4px 8px; border-radius:4px;">
+          2D Map Mode
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="mob-card-3d">
+    <div style="font-size:9px; color:#C6A15B; font-weight:700; text-transform:uppercase; letter-spacing:0.15em;" class="font-mono">
+      ZONE 01 • STEM CLUSTER
+    </div>
+    <h3 class="font-serif" style="font-size:18px; color:#FFFFFF; margin-top:6px; margin-bottom:8px;">Composite Science Hub</h3>
+    <p style="font-size:12px; color:rgba(255,255,255,0.7); line-height:1.5;">
+      Physics, organic chemistry, and biology suites with automated ventilation hoods and analytical apparatus.
+    </p>
+  </div>
+</body>
+</html>

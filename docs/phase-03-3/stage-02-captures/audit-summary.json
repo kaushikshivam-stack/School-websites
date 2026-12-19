@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-11-20T08:09:12.206Z",
+  "stage": "Stage 03.3B-02",
+  "concept": "Option 4 Hybrid — Concept C Editorial Luxury + Concept B 3D Campus Explorer Boundary + Concept A Architectural Framing",
+  "homepageAuditResults": [
+    {
+      "breakpoint": "desktop-1440",
+      "width": 1440,
+      "scrollW": 1432,
+      "clientW": 1432,
+      "overflow": 0,
+      "hasOverflow": false
+    },
+    {
+      "breakpoint": "desktop-1024",
+      "width": 1024,
+      "scrollW": 1016,
+      "clientW": 1016,
+      "overflow": 0,
+      "hasOverflow": false
+    },
+    {
+      "breakpoint": "tablet-768",
+      "width": 768,
+      "scrollW": 768,
+      "clientW": 768,
+      "overflow": 0,
+      "hasOverflow": false
+    },
+    {
+      "breakpoint": "mobile-430",
+      "width": 430,
+      "scrollW": 430,
+      "clientW": 430,
+      "overflow": 0,
+      "hasOverflow": false
+    },
+    {
+      "breakpoint": "mobile-390",
+      "width": 390,
+      "scrollW": 390,
+      "clientW": 390,
+      "overflow": 0,
+      "hasOverflow": false
+    },
+    {
+      "breakpoint": "mobile-375",
+      "width": 375,
+      "scrollW": 375,
+      "clientW": 375,
+      "overflow": 0,
+      "hasOverflow": false
+    },
+    {
+      "breakpoint": "mobile-320",
+      "width": 320,
+      "scrollW": 320,
+      "clientW": 320,
+      "overflow": 0,
+      "hasOverflow": false
+    }
+  ],
+  "routeAuditResults": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Where Exceptional Minds Shape the Architecture of Tomorrow.",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 425
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "title": "About Us | EduNova International School | EduNova International School",
+      "h1": "Nurturing Intellect. Inspiring Character.",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 429
+    },
+    {
+      "route": "/vision-mission",
+      "status": 200,
+      "title": "Vision & Mission | EduNova International School | EduNova International School",
+      "h1": "Vision, Mission & Core Values",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 432
+    },
+    {
+      "route": "/principal-message",
+      "status": 200,
+      "title": "Principal's Message | EduNova International School | EduNova International School",
+      "h1": "Principal's Welcome & Vision",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 434
+    },
+    {
+      "route": "/academics",
+      "status": 200,
+      "title": "Academic Pathways & Curriculum | EduNova International School | EduNova International School",
+      "h1": "Intellectual Discovery Across Every Stage",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 430
+    },
+    {
+      "route": "/facilities",
+      "status": 200,
+      "title": "Campus Facilities & Learning Studios | EduNova International School | EduNova International School",
+      "h1": "Spaces Engineered for Curiosity & Achievement",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 435
+    },
+    {
+      "route": "/infrastructure",
+      "status": 200,
+      "title": "Campus Infrastructure & Architecture | EduNova International School | EduNova International School",
+      "h1": "Architecture, Safety & Environment",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 418
+    },
+    {
+      "route": "/faculty",
+      "status": 200,
+      "title": "Faculty & Academic Leadership | EduNova International School | EduNova International School",
+      "h1": "Scholarly Mentorship. Inspiring Character.",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 432
+    },
+    {
+      "route": "/admissions",
+      "status": 200,
+      "title": "Admissions Overview & Guidelines (Session 2027–28) | EduNova International School | EduNova International School",
+      "h1": "Welcoming Future Leaders & Inquiring Minds",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 432
+    },
+    {
+      "route": "/apply",
+      "status": 200,
+      "title": "Apply for Admission (Session 2027–28) | EduNova International School | EduNova International School",
+      "h1": "Apply for Admission",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 419
+    },
+    {
+      "route": "/faq",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Frequently Asked Questions",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 417
+    },
+    {
+      "route": "/gallery",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Life, Learning & Moments at EduNova",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 420
+    },
+    {
+      "route": "/events",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Events, Conclaves & Celebrations",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 426
+    },
+    {
+      "route": "/news",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "School News, Circulars & Announcements",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 423
+    },
+    {
+      "route": "/achievements",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Scholarly Honors, Trophies & Distinctions",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 418
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "We Welcome Your Dialogue & Inquiries",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 419
+    },
+    {
+      "route": "/privacy",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Privacy Policy & Data Principles",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 429
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "title": "EduNova International School | Inspiring Excellence. Shaping Tomorrow.",
+      "h1": "Terms & Conditions of Service",
+      "overflow": 0,
+      "pass": true,
+      "loadMs": 424
+    }
+  ],
+  "totalRoutesChecked": 18,
+  "allRoutesPass": true,
+  "allBreakpointsPass": true
+}

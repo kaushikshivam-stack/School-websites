@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-11-20T07:09:23.871Z",
+  "prototypeUrl": "docs/phase-03-3/prototype/index.html",
+  "measuredPerformance": {
+    "loadTimeMs": 320,
+    "fps": 60,
+    "memory": {
+      "usedJSHeapSize": "4 MB",
+      "totalJSHeapSize": "9 MB"
+    },
+    "hasCanvas": true,
+    "rendererEngine": "Three.js r128 (WebGLRenderer)"
+  },
+  "assetSizes": {
+    "threeMinJs": "603 KB uncompressed (approx 140 KB gzipped)",
+    "orbitControlsJs": "26 KB",
+    "indexHtml": "16 KB",
+    "proceduralCampusModelPayload": "0 KB network (instanced directly in memory)",
+    "totalPrototypeAssetFootprint": "645 KB"
+  },
+  "captures": [
+    "01_3d_prototype_desktop.png",
+    "02_3d_prototype_hotspot_active.png",
+    "03_3d_prototype_2d_fallback.png",
+    "04_hybrid_desktop_full.png",
+    "05_hybrid_mobile_390.png",
+    "06_hybrid_facilities_inner.png",
+    "07_component_motion_board.png"
+  ]
+}

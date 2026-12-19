@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduNova Representative Inner Page — Campus Facilities & 3D Spatial Masterplan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: #F8F6F0;
+      color: #252B32;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    /* Top Breadcrumb & Navigation */
+    .top-bar {
+      background: #10243A;
+      padding: 18px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(198, 161, 91, 0.3);
+    }
+    .brand-group { display: flex; align-items: baseline; gap: 12px; }
+    .brand-title { font-size: 20px; font-weight: 700; color: #FFFFFF; }
+    .brand-sub { font-size: 9px; text-transform: uppercase; letter-spacing: 0.2em; color: #C6A15B; font-weight: 700; }
+    .nav-breadcrumbs { font-size: 11px; color: rgba(255, 255, 255, 0.6); display: flex; gap: 8px; align-items: center; }
+    .nav-breadcrumbs span.active { color: #C6A15B; font-weight: 700; }
+
+    /* Redesigned Elevated Inner Hero: Spatial 3D & Architectural Hybrid */
+    .inner-hero {
+      background: linear-gradient(135deg, #0A1624 0%, #10243A 60%, #193B5A 100%);
+      color: #FFFFFF;
+      padding: 64px 48px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 2px solid #C6A15B;
+    }
+    .inner-hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1320px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 10;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(198, 161, 91, 0.15);
+      border: 1px solid rgba(198, 161, 91, 0.4);
+      color: #C6A15B;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      margin-bottom: 16px;
+    }
+    .inner-hero-h1 {
+      font-size: 46px;
+      line-height: 1.15;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+    }
+    .inner-hero-h1 em {
+      font-style: italic;
+      color: #C6A15B;
+      font-weight: 400;
+    }
+    .inner-hero-lead {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.8);
+      max-width: 580px;
+      line-height: 1.65;
+      margin-bottom: 28px;
+    }
+
+    /* 3D Facility Explosion / Spatial Preview Card */
+    .facility-3d-box {
+      background: rgba(16, 36, 58, 0.7);
+      border: 1px solid rgba(198, 161, 91, 0.35);
+      border-radius: 16px;
+      padding: 24px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+    .box-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      color: #C6A15B;
+      margin-bottom: 14px;
+    }
+    .canvas-box {
+      height: 220px;
+      background: radial-gradient(circle at center, #193B5A 0%, #10243A 80%);
+      border-radius: 8px;
+      border: 1px solid rgba(198, 161, 91, 0.25);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .canvas-box svg { width: 130px; height: 130px; filter: drop-shadow(0 0 16px rgba(198, 161, 91, 0.4)); }
+    .control-row {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+    .control-chip {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #FFFFFF;
+      font-size: 10px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    /* Section Content */
+    .section { padding: 80px 48px; max-width: 1320px; margin: 0 auto; }
+    .sec-kicker {
+      font-size: 11px;
+      color: #C6A15B;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .sec-title {
+      font-size: 36px;
+      color: #10243A;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+
+    /* Elevated Facilities Chapter Cards */
+    .facility-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      background: #FFFFFF;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      box-shadow: 0 12px 36px -10px rgba(16, 36, 58, 0.08);
+      margin-bottom: 40px;
+    }
+    .facility-row img {
+      width: 100%;
+      height: 100%;
+      min-height: 340px;
+      object-fit: cover;
+    }
+    .facility-content {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .fac-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #C6A15B;
+      margin-bottom: 8px;
+    }
+    .fac-title { font-size: 26px; color: #10243A; font-weight: 700; margin-bottom: 12px; }
+    .fac-desc { font-size: 13px; color: #747B84; line-height: 1.65; margin-bottom: 20px; }
+    .spec-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      font-size: 11px;
+      color: #252B32;
+      font-weight: 600;
+    }
+    .spec-list li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .spec-list li::before {
+      content: '✓';
+      color: #C6A15B;
+      font-weight: 800;
+    }
+
+    .concept-tag {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #10243A;
+      color: #C6A15B;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid rgba(198,161,91,0.5);
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-tag">REPRESENTATIVE INNER PAGE: /facilities MOCKUP</div>
+
+  <div class="top-bar">
+    <div class="brand-group">
+      <div class="brand-title font-serif">EduNova</div>
+      <div class="brand-sub">Campus Infrastructure</div>
+    </div>
+    <div class="nav-breadcrumbs">
+      <span>Home</span>
+      <span>/</span>
+      <span>Campus &amp; Studios</span>
+      <span>/</span>
+      <span class="active">Facilities &amp; Studios</span>
+    </div>
+  </div>
+
+  <header class="inner-hero">
+    <div class="inner-hero-grid">
+      <div>
+        <div class="hero-badge">Campus Infrastructure &amp; Spatial Masterplan</div>
+        <h1 class="inner-hero-h1 font-serif">
+          Learning Studios Designed for <em>Discovery</em>.
+        </h1>
+        <p class="inner-hero-lead">
+          EduNova's purpose-built facilities blend natural light architecture, bioclimatic ventilation, and cutting-edge laboratory engineering to support rigorous scientific inquiry and artistic mastery.
+        </p>
+        <div style="display:flex; gap:12px;">
+          <div style="background:#C6A15B; color:#10243A; font-weight:700; font-size:12px; text-transform:uppercase; letter-spacing:0.1em; padding:12px 24px; border-radius:6px;">
+            Book In-Person Campus Walk
+          </div>
+          <div style="background:rgba(255,255,255,0.08); border:1px solid rgba(198,161,91,0.4); color:#FFFFFF; font-weight:600; font-size:12px; padding:12px 20px; border-radius:6px;">
+            Download Masterplan Folio
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Spatial Wireframe Mini-Viewer -->
+      <div class="facility-3d-box">
+        <div class="box-header font-mono">
+          <span>SPATIAL LAB EXPLOSION VIEW</span>
+          <span style="color:#FFFFFF;">COMPOSITE SCIENCE LAB</span>
+        </div>
+        <div class="canvas-box">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="30" y="30" width="100" height="100" rx="8" stroke="#C6A15B" stroke-width="1.5" stroke-dasharray="3 3"/>
+            <path d="M50 80 L80 50 L110 80 L80 110 Z" stroke="#FFFFFF" stroke-width="2" fill="rgba(198,161,91,0.2)"/>
+            <circle cx="80" cy="80" r="14" fill="#C6A15B"/>
+            <circle cx="80" cy="80" r="30" stroke="#C6A15B" stroke-width="1" opacity="0.6"/>
+            <line x1="80" y1="10" x2="80" y2="150" stroke="#C6A15B" stroke-width="1" opacity="0.4"/>
+            <line x1="10" y1="80" x2="150" y2="80" stroke="#C6A15B" stroke-width="1" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="control-row">
+          <div class="control-chip">Orbit 360°</div>
+          <div class="control-chip">Fume Hood Spec</div>
+          <div class="control-chip" style="background:#C6A15B; color:#10243A;">View 3D Model</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="sec-kicker">Empirical &amp; Experimental Havens</div>
+    <h2 class="sec-title font-serif">Flagship Campus Learning Studios</h2>
+
+    <!-- Facility 1 -->
+    <div class="facility-row">
+      <img src="/images/home/science-lab.jpg" alt="Science Laboratory">
+      <div class="facility-content">
+        <span class="fac-badge">STEM &amp; Empirical Inquiry</span>
+        <h3 class="fac-title font-serif">Composite Science Laboratories</h3>
+        <p class="fac-desc">
+          Spacious demonstration laboratories for Physics, Chemistry, and Biology designed around modern educational science standards. Outfitted with chemical fume ventilation hoods, optical microscopes, and digital data-logging interfaces.
+        </p>
+        <ul class="spec-list">
+          <li>Automated Eyewash Stations</li>
+          <li>Chemical Extraction Hoods</li>
+          <li>Digital Data Loggers</li>
+          <li>Botanical Observation Terraria</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Facility 2 -->
+    <div class="facility-row">
+      <img src="/images/home/robotics-lab.jpg" alt="Robotics Lab">
+      <div class="facility-content">
+        <span class="fac-badge">Technology &amp; Computational Design</span>
+        <h3 class="fac-title font-serif">Robotics &amp; AI Innovation Hub</h3>
+        <p class="fac-desc">
+          An advanced makerspace concept where students design, program, and prototype automated mechanisms. Outfitted with educational microcontrollers, 3D printing exploration bays, and floor arenas for algorithmic navigation testing.
+        </p>
+        <ul class="spec-list">
+          <li>Microcontroller Kits &amp; Sensors</li>
+          <li>Rapid 3D Prototyping Bays</li>
+          <li>Robotics Test Floor Arena</li>
+          <li>Algorithmic Modeling Stations</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

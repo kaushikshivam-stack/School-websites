@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduNova Concept C — Editorial Immersive Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: #F8F6F0;
+      color: #252B32;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    .font-serif { font-family: 'Playfair Display', serif; }
+
+    /* Minimalist Editorial Nav */
+    .editorial-nav {
+      border-bottom: 1px solid rgba(198, 161, 91, 0.35);
+      padding: 24px 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #F8F6F0;
+    }
+    .brand-group { display: flex; align-items: baseline; gap: 16px; }
+    .brand-title {
+      font-size: 26px;
+      font-weight: 800;
+      color: #10243A;
+      letter-spacing: -0.03em;
+    }
+    .brand-issue {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: #C6A15B;
+    }
+    .nav-editorial-links {
+      display: flex;
+      gap: 36px;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #10243A;
+    }
+    .editorial-cta {
+      border: 1px solid #10243A;
+      color: #10243A;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 10px 24px;
+      border-radius: 0;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+    .editorial-cta:hover {
+      background: #10243A;
+      color: #FFFFFF;
+    }
+
+    /* Asymmetric Editorial Hero */
+    .editorial-hero {
+      padding: 60px 64px;
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 64px;
+      align-items: center;
+      border-bottom: 1px solid rgba(198, 161, 91, 0.25);
+    }
+    .editorial-header-meta {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      color: #C6A15B;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .roman-num { font-size: 16px; font-weight: 400; font-family: 'Playfair Display', serif; }
+    .editorial-h1 {
+      font-size: 64px;
+      line-height: 1.05;
+      color: #10243A;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+    .editorial-h1 span {
+      font-style: italic;
+      font-weight: 400;
+      color: #C6A15B;
+    }
+    .editorial-lead {
+      font-size: 18px;
+      color: #252B32;
+      line-height: 1.6;
+      max-width: 580px;
+      margin-bottom: 36px;
+      font-weight: 400;
+    }
+    .editorial-byline {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #747B84;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .editorial-byline strong { color: #10243A; }
+
+    /* Editorial Right Frame with 3D Sculptural Rotating Emblem */
+    .editorial-frame {
+      position: relative;
+      background: #10243A;
+      border-radius: 4px;
+      padding: 24px;
+      box-shadow: 20px 20px 0px rgba(198, 161, 91, 0.3);
+      border: 1px solid #C6A15B;
+    }
+    .frame-photo {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+      filter: contrast(1.05);
+    }
+    .sculpture-overlay {
+      position: absolute;
+      bottom: 40px;
+      left: 40px;
+      right: 40px;
+      background: rgba(248, 246, 240, 0.95);
+      backdrop-filter: blur(16px);
+      padding: 20px 24px;
+      border: 1px solid #C6A15B;
+    }
+    .sculpture-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #10243A;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .sculpture-sub {
+      font-size: 12px;
+      color: #747B84;
+      margin-top: 4px;
+    }
+
+    /* Asymmetric Staggered Magazine Layout */
+    .editorial-section {
+      padding: 100px 64px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .section-header-editorial {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2px solid #10243A;
+      padding-bottom: 24px;
+      margin-bottom: 60px;
+    }
+    .asymmetric-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr 0.9fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .mag-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      padding: 36px 30px;
+      position: relative;
+      box-shadow: 0 10px 30px -10px rgba(16, 36, 58, 0.06);
+    }
+    .mag-card.featured {
+      background: #10243A;
+      color: #FFFFFF;
+      border-color: #C6A15B;
+      transform: translateY(-20px);
+      box-shadow: 0 20px 40px -10px rgba(16, 36, 58, 0.25);
+    }
+    .mag-card.featured .mag-title { color: #FFFFFF; }
+    .mag-card.featured .mag-desc { color: rgba(255, 255, 255, 0.75); }
+    .mag-card.featured .roman-badge { color: #C6A15B; border-color: rgba(198, 161, 91, 0.4); }
+
+    .roman-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: #C6A15B;
+      border-bottom: 1px solid #C6A15B;
+      padding-bottom: 4px;
+      margin-bottom: 16px;
+    }
+    .mag-title {
+      font-size: 26px;
+      font-weight: 700;
+      color: #10243A;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .mag-desc {
+      font-size: 14px;
+      color: #747B84;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .mag-link {
+      font-size: 11px;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: #C6A15B;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .concept-tag {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #10243A;
+      color: #F8F6F0;
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 800;
+      border: 1px solid #C6A15B;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-tag">CONCEPT C — EDITORIAL IMMERSIVE LUXURY MOCKUP</div>
+
+  <nav class="editorial-nav">
+    <div class="brand-group">
+      <div class="brand-title font-serif">EDUNOVA</div>
+      <div class="brand-issue font-serif">FOLIO 2027–28 • AN INTERNATIONAL MONOGRAPH</div>
+    </div>
+    <div class="nav-editorial-links">
+      <span>Heritage</span>
+      <span>Scholastics</span>
+      <span>Faculty</span>
+      <span>The Campus</span>
+      <span>Inscriptions</span>
+    </div>
+    <a href="#" class="editorial-cta">Request Monograph</a>
+  </nav>
+
+  <header class="editorial-hero">
+    <div>
+      <div class="editorial-header-meta">
+        <span class="roman-num">VOLUME I</span>
+        <span>•</span>
+        <span>THE PEDAGOGY OF PURPOSE</span>
+      </div>
+      <h1 class="editorial-h1 font-serif">
+        The Architecture <em>of</em> Intellect.
+      </h1>
+      <p class="editorial-lead">
+        At EduNova, education is not an assembly of disparate subjects, but a grand cathedral of interconnected discovery. We cultivate classical eloquence, scientific rigor, and ethical poise.
+      </p>
+      <div class="editorial-byline">
+        <span>Head of School: <strong>Dr. Evelyn Vance</strong></span>
+        <span>•</span>
+        <span>Curricular Board: <strong>International Baccalaureate &amp; CBSE</strong></span>
+      </div>
+    </div>
+
+    <!-- Editorial Right Frame -->
+    <div class="editorial-frame">
+      <img src="/images/home/welcome-campus.jpg" alt="EduNova Campus" class="frame-photo">
+      <div class="sculpture-overlay">
+        <div class="sculpture-title font-serif">3D Sculptural Masterplan Exhibit</div>
+        <div class="sculpture-sub">Curated scale model of the 18-acre green corridor by EduNova Architectural Design Studio.</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="editorial-section">
+    <div class="section-header-editorial">
+      <div>
+        <span class="roman-badge">CHAPTER II</span>
+        <h2 class="font-serif" style="font-size: 44px; color: #10243A; margin-top: 6px;">Curricular Chapters &amp; Scholastic Rigor</h2>
+      </div>
+      <div style="font-size: 13px; color: #747B84; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600;">
+        From Foundation to Fellowship
+      </div>
+    </div>
+
+    <div class="asymmetric-grid">
+      <!-- Card 1 -->
+      <div class="mag-card">
+        <span class="roman-badge">SECTION A</span>
+        <h3 class="mag-title font-serif">The Primary School Monograph</h3>
+        <p class="mag-desc">
+          Building conceptual frameworks in arithmetic, linguistic expression, and environmental stewardship through investigative thematic units.
+        </p>
+        <span class="mag-link">Read Chapter →</span>
+      </div>
+
+      <!-- Card 2 (Featured Asymmetric) -->
+      <div class="mag-card featured">
+        <span class="roman-badge">SIGNATURE CHAPTER</span>
+        <h3 class="mag-title font-serif">The Computational &amp; Science Pavilions</h3>
+        <p class="mag-desc">
+          Where empirical exploration meets artificial intelligence. Advanced laboratories equipped with optical spectrometry, robotics arenas, and bio-informatics.
+        </p>
+        <span class="mag-link" style="color: #C6A15B;">Explore Studios &amp; 3D Lab →</span>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="mag-card">
+        <span class="roman-badge">SECTION C</span>
+        <h3 class="mag-title font-serif">Senior Pre-University Colloquium</h3>
+        <p class="mag-desc">
+          Rigorous independent dissertations, university admissions advisory, and high-level seminars in ethics, literature, and global economics.
+        </p>
+        <span class="mag-link">Review Placement Advisory →</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

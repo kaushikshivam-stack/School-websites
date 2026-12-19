@@ -1,0 +1,160 @@
+{
+  "timestamp": "2026-11-20T16:04:29.008Z",
+  "baselineCheck": {
+    "hasDock": true,
+    "buttonCount": 5,
+    "all44px": true,
+    "hasLightingGroup": true,
+    "lightingButtonCount": 3,
+    "allLighting44px": true
+  },
+  "mobile390Metrics": {
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "hasOverflow": false,
+    "dockHeight": 54,
+    "buttonCount": 5,
+    "all44px": true,
+    "lightButtonCount": 3,
+    "allLight44px": true
+  },
+  "mobile320Metrics": {
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "hasOverflow": false
+  },
+  "blueprint320Metrics": {
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "hasOverflow": false,
+    "bpVisible": true
+  },
+  "overflowResults": [
+    {
+      "bp": 1440,
+      "scrollWidth": 1432,
+      "clientWidth": 1432,
+      "overflow": 0
+    },
+    {
+      "bp": 1024,
+      "scrollWidth": 1016,
+      "clientWidth": 1016,
+      "overflow": 0
+    },
+    {
+      "bp": 768,
+      "scrollWidth": 760,
+      "clientWidth": 760,
+      "overflow": 0
+    },
+    {
+      "bp": 390,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": 0
+    },
+    {
+      "bp": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": 0
+    }
+  ],
+  "routeResults": [
+    {
+      "url": "http://localhost:3000/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/about",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/academics",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/achievements",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/admissions",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/apply",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/contact",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/events",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/facilities",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/faculty",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/faq",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/gallery",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/infrastructure",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/news",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/principal-message",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/privacy",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/terms",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/vision-mission",
+      "status": 200
+    }
+  ],
+  "zoneCaptures": {
+    "Rotunda": {
+      "daylight": "zone_01_rotunda_daylight.png",
+      "golden": "zone_01_rotunda_golden.png",
+      "twilight": "zone_01_rotunda_twilight.png"
+    },
+    "STEM": {
+      "daylight": "zone_02_stem_daylight.png",
+      "golden": "zone_02_stem_golden.png",
+      "twilight": "zone_02_stem_twilight.png"
+    },
+    "Wings": {
+      "daylight": "zone_03_wings_daylight.png",
+      "golden": "zone_03_wings_golden.png",
+      "twilight": "zone_03_wings_twilight.png"
+    },
+    "Dome": {
+      "daylight": "zone_04_dome_daylight.png",
+      "golden": "zone_04_dome_golden.png",
+      "twilight": "zone_04_dome_twilight.png"
+    }
+  }
+}

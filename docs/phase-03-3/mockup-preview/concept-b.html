@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EduNova Concept B — Immersive Future Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: #0A1624;
+      color: #F8F6F0;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    /* Spatial Floating Navbar */
+    .nav-container {
+      position: sticky;
+      top: 16px;
+      z-index: 50;
+      padding: 0 48px;
+    }
+    .nav-pill {
+      background: rgba(16, 36, 58, 0.75);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(198, 161, 91, 0.35);
+      border-radius: 9999px;
+      padding: 12px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    }
+    .brand-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+    .brand-sub {
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: #C6A15B;
+      font-weight: 700;
+    }
+    .telemetry-chip {
+      font-size: 10px;
+      color: #C6A15B;
+      background: rgba(198, 161, 91, 0.1);
+      padding: 4px 10px;
+      border-radius: 9999px;
+      border: 1px solid rgba(198, 161, 91, 0.25);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pulse-dot {
+      width: 6px;
+      height: 6px;
+      background: #C6A15B;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #C6A15B;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.85); }
+    .nav-cta {
+      background: linear-gradient(135deg, #C6A15B 0%, #A37F38 100%);
+      color: #0A1624;
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 8px 18px;
+      border-radius: 9999px;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(198, 161, 91, 0.4);
+    }
+
+    /* 3D Spatial Hero */
+    .hero-3d {
+      position: relative;
+      height: 680px;
+      display: flex;
+      align-items: center;
+      padding: 0 48px;
+      overflow: hidden;
+      background: radial-gradient(circle at 70% 50%, #193B5A 0%, #10243A 40%, #0A1624 80%);
+    }
+    .grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image: 
+        linear-gradient(rgba(198, 161, 91, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(198, 161, 91, 0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      transform: perspective(600px) rotateX(45deg) translateY(-80px);
+      opacity: 0.7;
+    }
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 10;
+    }
+    .hero-kicker {
+      color: #C6A15B;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-title {
+      font-size: 56px;
+      line-height: 1.08;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 20px;
+    }
+    .hero-title span {
+      background: linear-gradient(135deg, #FFFFFF 30%, #C6A15B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-desc {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+      max-width: 520px;
+    }
+    .hero-actions { display: flex; gap: 16px; }
+    .btn-gold-3d {
+      background: #C6A15B;
+      color: #0A1624;
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 14px 28px;
+      border-radius: 8px;
+      box-shadow: 0 0 20px rgba(198, 161, 91, 0.4);
+    }
+    .btn-glass-3d {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 12px;
+      padding: 14px 24px;
+      border-radius: 8px;
+      backdrop-filter: blur(10px);
+    }
+
+    /* 3D Campus Interactive Canvas Box */
+    .spatial-viewport {
+      background: rgba(16, 36, 58, 0.6);
+      border: 1px solid rgba(198, 161, 91, 0.35);
+      border-radius: 20px;
+      height: 480px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .spatial-hud {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 20;
+    }
+    .hud-chip {
+      background: rgba(10, 22, 36, 0.8);
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      padding: 6px 12px;
+      border-radius: 9999px;
+      font-size: 10px;
+      color: #C6A15B;
+    }
+
+    /* Interactive 3D Model Wireframe/Glb Simulation */
+    .model-wireframe {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .wireframe-svg {
+      width: 75%;
+      height: 75%;
+      filter: drop-shadow(0 0 25px rgba(198, 161, 91, 0.35));
+    }
+
+    /* Hotspot pins */
+    .hotspot {
+      position: absolute;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transform: translate(-50%, -50%);
+    }
+    .hotspot-beacon {
+      width: 18px;
+      height: 18px;
+      background: #C6A15B;
+      border-radius: 50%;
+      border: 3px solid #0A1624;
+      box-shadow: 0 0 15px #C6A15B;
+      animation: pulse-beacon 2s infinite;
+    }
+    @keyframes pulse-beacon {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(198, 161, 91, 0.7); }
+      70% { transform: scale(1.15); box-shadow: 0 0 0 12px rgba(198, 161, 91, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(198, 161, 91, 0); }
+    }
+    .hotspot-label {
+      background: rgba(10, 22, 36, 0.9);
+      border: 1px solid rgba(198, 161, 91, 0.4);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    .spatial-dock {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      background: rgba(10, 22, 36, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(198, 161, 91, 0.3);
+      border-radius: 12px;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+    }
+    .dock-controls { display: flex; gap: 8px; }
+    .dock-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #FFFFFF;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 10px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Section 2: Floating 3D Cards */
+    .section-3d { padding: 80px 48px; max-width: 1320px; margin: 0 auto; }
+    .card-grid-3d {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 48px;
+    }
+    .glass-card {
+      background: rgba(16, 36, 58, 0.5);
+      border: 1px solid rgba(198, 161, 91, 0.25);
+      border-radius: 16px;
+      padding: 32px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .glass-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      border-color: rgba(198, 161, 91, 0.7);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5), 0 0 20px rgba(198, 161, 91, 0.2);
+    }
+    .card-coord {
+      font-size: 9px;
+      color: #C6A15B;
+      letter-spacing: 0.15em;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+    .card-title-3d {
+      font-size: 22px;
+      color: #FFFFFF;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .card-desc-3d {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.6;
+    }
+
+    .concept-tag {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #C6A15B;
+      color: #0A1624;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-tag">CONCEPT B — IMMERSIVE FUTURE CAMPUS MOCKUP</div>
+
+  <div class="nav-container">
+    <div class="nav-pill">
+      <div>
+        <div class="brand-title font-serif">EduNova</div>
+        <div class="brand-sub">Spatial Campus Vision</div>
+      </div>
+      <div class="telemetry-chip font-mono">
+        <span class="pulse-dot"></span>
+        <span>LAT 28.5355° N, LONG 77.3910° E • REAL-TIME 3D DIGITAL TWIN</span>
+      </div>
+      <div class="nav-links">
+        <span>Vision</span>
+        <span>Academics</span>
+        <span>3D Masterplan</span>
+        <span>Innovation</span>
+        <span>Admissions</span>
+      </div>
+      <a href="#" class="nav-cta">Explore 3D Model</a>
+    </div>
+  </div>
+
+  <header class="hero-3d">
+    <div class="grid-lines"></div>
+    <div class="hero-layout">
+      <div>
+        <div class="hero-kicker">
+          <span>The Next Frontier of International Education</span>
+        </div>
+        <h1 class="hero-title font-serif">
+          Where Intellectual Inquiry <span>Transcends Boundaries</span>.
+        </h1>
+        <p class="hero-desc">
+          EduNova's 18-acre next-generation campus is engineered around AI-assisted research, collaborative laboratories, and bio-climatic architectural zoning. Explore our spatial digital twin in real time.
+        </p>
+        <div class="hero-actions">
+          <div class="btn-gold-3d">Orbit 3D Campus</div>
+          <div class="btn-glass-3d">Curriculum Specifications</div>
+        </div>
+      </div>
+
+      <!-- Core Interactive 3D Canvas Mockup -->
+      <div class="spatial-viewport">
+        <div class="spatial-hud">
+          <div class="hud-chip font-mono">3D ORBIT MODE • 60 FPS STABLE</div>
+          <div class="hud-chip font-mono">DRAG TO ROTATE • SCROLL TO ZOOM</div>
+        </div>
+
+        <div class="model-wireframe">
+          <!-- Stylized Isometric Campus Masterplan SVG Simulation -->
+          <svg class="wireframe-svg" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Ground isometric grid -->
+            <path d="M50 200 L250 80 L450 200 L250 320 Z" stroke="#193B5A" stroke-width="2" fill="rgba(16, 36, 58, 0.4)"/>
+            <path d="M100 200 L250 110 L400 200 L250 290 Z" stroke="rgba(198, 161, 91, 0.2)" stroke-width="1"/>
+            
+            <!-- Central Rotunda Building -->
+            <cylinder cx="250" cy="180" r="40" height="60" />
+            <path d="M220 180 L220 130 Q250 110 280 130 L280 180 Z" fill="rgba(198, 161, 91, 0.25)" stroke="#C6A15B" stroke-width="1.5"/>
+            <ellipse cx="250" cy="130" rx="30" ry="12" fill="rgba(198, 161, 91, 0.4)" stroke="#C6A15B" stroke-width="1.5"/>
+
+            <!-- Academic Wing Left -->
+            <path d="M120 220 L180 180 L200 200 L140 240 Z" fill="rgba(25, 59, 90, 0.6)" stroke="#C6A15B" stroke-width="1.2"/>
+            <path d="M120 220 L120 190 L180 150 L180 180 Z" fill="rgba(25, 59, 90, 0.8)" stroke="#C6A15B" stroke-width="1.2"/>
+            <path d="M180 180 L180 150 L200 170 L200 200 Z" fill="rgba(25, 59, 90, 0.7)" stroke="#C6A15B" stroke-width="1.2"/>
+
+            <!-- STEM Robotics Pavilion Right -->
+            <path d="M300 200 L360 160 L390 180 L330 220 Z" fill="rgba(25, 59, 90, 0.6)" stroke="#C6A15B" stroke-width="1.2"/>
+            <path d="M300 200 L300 165 L360 125 L360 160 Z" fill="rgba(25, 59, 90, 0.8)" stroke="#C6A15B" stroke-width="1.2"/>
+
+            <!-- Olympic Aquatics Dome Back -->
+            <path d="M210 110 Q250 80 290 110 L290 125 Q250 95 210 125 Z" fill="rgba(198, 161, 91, 0.3)" stroke="#C6A15B" stroke-width="1.2"/>
+
+            <!-- Connecting Pedestrian Canopy -->
+            <path d="M180 180 L220 160" stroke="#C6A15B" stroke-width="2" stroke-dasharray="3 3"/>
+            <path d="M280 160 L300 180" stroke="#C6A15B" stroke-width="2" stroke-dasharray="3 3"/>
+          </svg>
+
+          <!-- Hotspots -->
+          <div class="hotspot" style="top: 40%; left: 50%;">
+            <div class="hotspot-beacon"></div>
+            <div class="hotspot-label">Central Knowledge Rotunda</div>
+          </div>
+
+          <div class="hotspot" style="top: 55%; left: 30%;">
+            <div class="hotspot-beacon"></div>
+            <div class="hotspot-label">Academic Wings (Grades 1–12)</div>
+          </div>
+
+          <div class="hotspot" style="top: 48%; left: 74%;">
+            <div class="hotspot-beacon"></div>
+            <div class="hotspot-label">AI &amp; Robotics Pavilion</div>
+          </div>
+        </div>
+
+        <div class="spatial-dock">
+          <div>
+            <span style="color: #C6A15B; font-weight: 700;">Spatial Navigation:</span>
+            <span style="color: rgba(255,255,255,0.7); margin-left: 6px;">Orbit Camera • Pan View • Zone Inspector</span>
+          </div>
+          <div class="dock-controls">
+            <button class="dock-btn">Zoom In (+)</button>
+            <button class="dock-btn">Zoom Out (-)</button>
+            <button class="dock-btn">Reset View (↺)</button>
+            <button class="dock-btn" style="background:#C6A15B; color:#0A1624; border-color:#C6A15B;">2D Map Switch</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-3d">
+    <div class="telemetry-chip font-mono" style="display:inline-flex;">INNOVATION PILLARS</div>
+    <h2 class="font-serif" style="font-size: 38px; color: #FFFFFF; margin-top: 14px;">Next-Generation Architectural Facilities</h2>
+    <p style="color: rgba(255,255,255,0.7); font-size: 15px; max-width: 620px; margin-top: 8px;">
+      Every facility is integrated into the 3D telemetry system, combining physical laboratory spaces with digital research nodes.
+    </p>
+
+    <div class="card-grid-3d">
+      <div class="glass-card">
+        <div class="card-coord font-mono">ZONE 01 • STEM CLUSTER</div>
+        <h3 class="card-title-3d font-serif">Composite Science Hub</h3>
+        <p class="card-desc-3d">
+          Sensor-driven physics, organic chemistry, and molecular biology studios featuring automated safety ventilation and digital analytical balances.
+        </p>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-coord font-mono">ZONE 02 • COMPUTATIONAL DESIGN</div>
+        <h3 class="card-title-3d font-serif">AI &amp; Robotics Foundry</h3>
+        <p class="card-desc-3d">
+          Rapid fabrication bays with educational microcontrollers, algorithmic modeling terminals, and dedicated robotics testing arenas.
+        </p>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-coord font-mono">ZONE 03 • ATHLETIC COMPLEX</div>
+        <h3 class="card-title-3d font-serif">Olympic Aquatics Arena</h3>
+        <p class="card-desc-3d">
+          Temperature-controlled 8-lane competition swimming pavilion, multi-sport gymnasium, and biometric athletic development center.
+        </p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
